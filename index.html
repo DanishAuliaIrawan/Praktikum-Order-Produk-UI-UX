@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk - Kaos Polos Premium</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f79c47;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-detail {
+            display: flex;
+            gap: 30px;
+        }
+
+        .product-image {
+            flex: 1;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        .product-info {
+            flex: 1;
+        }
+
+        .rating {
+            color: gold;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .rating span {
+            color: #333;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+
+        h1 {
+            color: #333;
+            margin-top: 0;
+        }
+
+        .price {
+            font-size: 2em;
+            color: #e63946;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .variant-option label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .variant-buttons button {
+            padding: 8px 15px;
+            margin-right: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .variant-buttons button.selected {
+            border-color: #007bff;
+            background-color: #e7f5ff;
+            font-weight: bold;
+        }
+
+        .actions button {
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-top: 20px;
+        }
+
+        .reviews {
+            margin-top: 40px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .review-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            background-color: #fafafa;
+        }
+
+        .reviewer-name {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .review-rating {
+            color: gold;
+            margin-top: 5px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="product-detail">
+            <div class="product-image">
+                <img src="https://img.id.my-best.com/product_images/b9dac2736a10f03fda72a7b0a5230c7e.png?ixlib=rails-4.3.1&q=70&lossless=0&w=800&h=800&fit=clip&s=e06ffffa67e8e226dea5ff937a8cd2dd"
+                    alt="Kaos Polos Premium">
+            </div>
+
+            <div class="product-info">
+                <div class="rating">
+                    ★★★★★
+                    <span>4.8 (124 Ulasan)</span>
+                </div>
+
+                <h1>Gitar Elektrik PAC112V YAMAHA</h1>
+                <p class="price">Rp. 3.500.000</p>
+
+                <div class="variant-option">
+                    <label for="material">Pilih Warna:</label>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+
+                        <button type="button" data-color="#E53935" style="
+                background-color: #E53935;
+                color: #FFFFFF;
+                border: 2px solid #E53935;
+                padding: 10px 15px;
+                border-radius: 25px; /* Bentuk tombol melingkar/oval */
+                cursor: pointer;
+                font-weight: bold;
+                min-width: 100px;
+                transition: background-color 0.3s;
+            " onmouseover="this.style.backgroundColor='#C62828'" onmouseout="this.style.backgroundColor='#E53935'">
+                            Merah
+                        </button>
+
+                        <button type="button" data-color="#1E88E5" style="
+                background-color: #8fc2f0;
+                color: #FFFFFF;
+                border: 2px solid #8fc2f0;
+                padding: 10px 15px;
+                border-radius: 25px;
+                cursor: pointer;
+                font-weight: bold;
+                min-width: 100px;
+                transition: background-color 0.3s;
+            " onmouseover="this.style.backgroundColor='#1565C0'" onmouseout="this.style.backgroundColor='#1E88E5'">
+                            Biru
+                        </button>
+
+                        <button type="button" data-color="#4CAF50" style="
+                background-color: #878a87;
+                color: #FFFFFF;
+                border: 2px solid #848784;
+                padding: 10px 15px;
+                border-radius: 25px;
+                cursor: pointer;
+                font-weight: bold;
+                min-width: 100px;
+                transition: background-color 0.3s;
+            " onmouseover="this.style.backgroundColor='#757575'" onmouseout="this.style.backgroundColor='#848784'">
+                            Abu-Abu
+                        </button>
+
+                        <button type="button" data-color="#212121" style="
+                background-color: #facc9b;
+                color: #FFFFFF;
+                border: 2px solid #facc9b;
+                padding: 10px 15px;
+                border-radius: 25px;
+                cursor: pointer;
+                font-weight: bold;
+                min-width: 100px;
+                transition: background-color 0.3s;
+            " onmouseover="this.style.backgroundColor='#d6a65b'" onmouseout="this.style.backgroundColor='#facc9b'">
+                            Cream
+                        </button>
+
+                        
+                    </div>
+                </div>
+
+                <p style="margin-top: 20px;">
+                    <strong>Deskripsi Singkat:</strong> Yamaha Pacifica PAC112V adalah salah satu gitar elektrik
+                    terlaris dan paling direkomendasikan untuk pemula hingga pemain tingkat menengah yang mencari
+                    keserbagunaan dengan harga terjangkau.Secara keseluruhan, PAC112V adalah all-rounder (serba bisa)
+                    yang ideal untuk eksplorasi berbagai genre musik seperti rock, blues, pop, dan jazz, tanpa harus
+                    mengeluarkan biaya yang terlalu tinggi.
+                </p>
+
+                <div class="actions">
+                    <button>Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="reviews">
+            <h2>Ulasan Pelanggan (124)</h2>
+
+            <div class="review-item">
+                <span class="reviewer-name">Adam Smith</span>
+                <div class="review-rating">★★★★★</div>
+                <p>Gitar ini sangat nyaman dimainkan dan suaranya sangat bagus dan sangat cocok untuk pemula</p>
+            </div>
+
+            <div class="review-item">
+                <span class="reviewer-name">Curt Cobain</span>
+                <div class="review-rating">★★★★☆</div>
+                <p>Kualitas gitarnya bagus,walaupun harganya sedikit mahal, tetapi saya rasa ini sebanding dengan suara nya yang dihasilkan dan juga sangat cocok untuk main berbagai genre seperti rock,metal,blues,dan juga jazz.</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
